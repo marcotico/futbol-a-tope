@@ -264,7 +264,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 30px;font-size:13px;color:v
 <header class="top">
   <div class="top-in">
     <h1 class="brand">Fútbol a Tope</h1>
-    <span class="stamp">Diseñada por Marco. Datos del 23 de noviembre de 2026</span>
+    <span class="stamp">Diseñada por Marco. Datos del 25 de noviembre de 2026</span>
     <button class="theme" id="theme" aria-label="Cambiar entre modo claro y oscuro">🌙</button>
     <nav class="tabs" aria-label="Secciones">
       <button class="tab" data-v="hoy"><span class="ic" aria-hidden="true">📋</span>Hoy</button>
@@ -357,7 +357,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 30px;font-size:13px;color:v
 </main>
 
 <footer>
-  <b>Fútbol a Tope</b>, diseñada por Marco. Datos recopilados el 23/11/2026 de AFP, UEFA, LaLiga, Premier League, DFL, LFP y prensa deportiva (AS, Sport, Marca, DAZN, SI, Fichajes.net, Kicker y otros). Horarios en hora peninsular española. Para actualizar resultados, pídele a Claude que actualice la app.
+  <b>Fútbol a Tope</b>, diseñada por Marco. Datos recopilados el 25/11/2026 de AFP, UEFA, LaLiga, Premier League, DFL, LFP y prensa deportiva (AS, Sport, Marca, DAZN, SI, Fichajes.net, Kicker y otros). Horarios en hora peninsular española. Para actualizar resultados, pídele a Claude que actualice la app.
 </footer>
 
 <dialog id="dlg-team" aria-labelledby="dt-name"></dialog>
@@ -404,7 +404,7 @@ const COMPS = {
    ["Racing","Real Sociedad",3,2,"Zabiri 6', 8', Canales 68' (pen.)","Oyarzabal 45+1', Guedes 60'"],
    ["Osasuna","Málaga",1,0,"Budimir 20'",""],
    ["Getafe","Atlético",0,3,"","Baena 10', Cardoso 30', Grimaldo 90+2' (pen.)"],
-   {h:"Levante",a:"Elche",d:"2026-11-23",t:"21:00"}
+   ["Levante","Elche",1,1,"Requena 88'","Revivo 62'"]
   ]},
   {label:"Jornada 14",up:1,matches:[
    {h:"Levante",a:"Racing",d:"2026-11-27",t:"21:00"},
@@ -455,7 +455,7 @@ const COMPS = {
    ["Newcastle","Arsenal",2,2,"Barnes 49', Thiaw 62'","Eze 33', Madueke 78'"],
    ["Hull","Brighton",2,0,"McBurnie 90+2', 90+5'",""],
    ["Liverpool","Man United",4,0,"Szoboszlai 10', Wirtz 13', Ngumoha 66', Víctor Muñoz 82'",""],
-   {h:"Brentford",a:"Everton",d:"2026-11-23",t:"21:00"}
+   ["Brentford","Everton",4,0,"Lewis-Potter 23', 25', Janelt 67', Carvalho 90+1'",""]
   ]},
   {label:"Jornada 12",up:1,matches:[
    {h:"Nottingham",a:"Chelsea",d:"2026-11-27",t:"21:00"},
@@ -481,7 +481,7 @@ const COMPS = {
    ["Sassuolo","Génova",0,2,"","Osmajić 26', 38'"],
    ["Milan","Frosinone",5,1,"Calvani 4' (p.p.), Ramos 19', Jashari 48', Cissè 60', Pulisic 68'","Masini 25'"],
    ["Atalanta","Inter",4,4,"Elmas 35', De Ketelaere 72', 80', Kessié 90+1' (pen.)","Esposito 16', 32', 52', Sučić 76' (pen.)"],
-   {h:"Monza",a:"Fiorentina",d:"2026-11-23",t:"20:45"}
+   ["Monza","Fiorentina",3,0,"Varela 45' (pen.), 51', Robinson 59'",""]
   ]},
   {label:"Jornada 13",up:1,matches:[
    {h:"Venezia",a:"Bolonia",d:"2026-11-27",t:"20:45"},
@@ -581,16 +581,16 @@ const COMPS = {
    ["Slavia Praga","Arsenal",1,2,"","Madueke, Gyökeres"],
    ["Viking","Sabah",4,1,"",""]
   ]},
-  {label:"Jornada 5",up:1,matches:[
-   {h:"Bodø/Glimt",a:"LASK",d:"2026-11-24",t:"18:45"},
-   {h:"Galatasaray",a:"Aston Villa",d:"2026-11-24",t:"18:45"},
-   {h:"Arsenal",a:"Dortmund",d:"2026-11-24",t:"21:00"},
-   {h:"Como",a:"AEK",d:"2026-11-24",t:"21:00"},
-   {h:"Feyenoord",a:"Porto",d:"2026-11-24",t:"21:00"},
-   {h:"Man City",a:"Nápoles",d:"2026-11-24",t:"21:00"},
-   {h:"Leipzig",a:"Lens",d:"2026-11-24",t:"21:00"},
-   {h:"Real Madrid",a:"PSV",d:"2026-11-24",t:"21:00"},
-   {h:"Slovan",a:"Betis",d:"2026-11-24",t:"21:00"},
+  {label:"Jornada 5",date:"2026-11-24",note:"Los partidos del miércoles 25 aparecen con su horario hasta que se jueguen.",matches:[
+   ["Bodø/Glimt","LASK",1,0,"",""],
+   ["Galatasaray","Aston Villa",1,0,"",""],
+   ["Arsenal","Dortmund",1,1,"",""],
+   ["Como","AEK",1,0,"",""],
+   ["Feyenoord","Porto",0,1,"",""],
+   ["Man City","Nápoles",2,2,"Cherki 86'",""],
+   ["Leipzig","Lens",3,1,"",""],
+   ["Real Madrid","PSV",5,1,"Valverde, Bellingham, Mbappé (2), Vinícius",""],
+   ["Slovan","Betis",0,2,"","Cucho Hernández (2)"],
    {h:"Sabah",a:"Barcelona",d:"2026-11-25",t:"18:45"},
    {h:"Slavia Praga",a:"Villarreal",d:"2026-11-25",t:"18:45"},
    {h:"Atlético",a:"Viking",d:"2026-11-25",t:"21:00"},
@@ -606,24 +606,24 @@ const COMPS = {
 
 // Clasificaciones: [equipo, PJ, G, E, P, GF, GC, Pts]
 const TABLES = {
- laliga:{zones:{ucl:4,uel:6,rel:18},note:"Falta el Levante–Elche del lunes 23.",rows:[
+ laliga:{zones:{ucl:4,uel:6,rel:18},rows:[
   ["Barcelona",13,12,0,1,51,15,36],["Real Madrid",13,11,0,2,33,11,33],["Atlético",13,10,1,2,26,10,31],["Betis",13,8,3,2,21,16,27],
   ["Real Sociedad",13,7,1,5,23,23,22],["Sevilla",13,5,4,4,18,20,19],["Racing",13,5,2,6,20,32,17],["Athletic",12,4,4,4,15,12,16],
   ["Alavés",13,4,4,5,18,18,16],["Villarreal",13,4,3,6,19,18,15],["Espanyol",13,4,3,6,14,14,15],["Deportivo",13,3,6,4,16,17,15],
-  ["Osasuna",13,4,3,6,13,23,15],["Celta",13,2,7,4,11,12,13],["Rayo",12,3,3,6,15,22,12],["Valencia",13,3,3,7,9,20,12],
-  ["Getafe",13,3,3,7,8,21,12],["Levante",12,2,5,5,16,21,11],["Elche",12,2,4,6,14,20,10],["Málaga",13,0,5,8,9,24,5]]},
- premier:{zones:{ucl:4,uel:5,rel:18},note:"Falta el Brentford–Everton del lunes 23.",rows:[
+  ["Osasuna",13,4,3,6,13,23,15],["Celta",13,2,7,4,11,12,13],["Levante",13,2,6,5,17,22,12],["Rayo",12,3,3,6,15,22,12],
+  ["Valencia",13,3,3,7,9,20,12],["Getafe",13,3,3,7,8,21,12],["Elche",13,2,5,6,15,21,11],["Málaga",13,0,5,8,9,24,5]]},
+ premier:{zones:{ucl:4,uel:5,rel:18},rows:[
   ["Arsenal",11,9,1,1,17,7,28],["Brighton",11,7,1,3,26,9,22],["Man City",11,7,1,3,22,14,22],["Liverpool",11,6,3,2,18,10,21],
-  ["Bournemouth",11,5,3,3,18,14,18],["Leeds",11,4,5,2,14,9,17],["Everton",10,4,4,2,12,10,16],["Chelsea",11,5,1,5,20,20,16],
-  ["Tottenham",11,4,3,4,12,11,15],["Brentford",10,3,5,2,16,11,14],["Hull",11,3,5,3,13,11,14],["Aston Villa",11,3,5,3,14,17,14],
+  ["Bournemouth",11,5,3,3,18,14,18],["Brentford",11,4,5,2,20,11,17],["Leeds",11,4,5,2,14,9,17],["Chelsea",11,5,1,5,20,20,16],
+  ["Everton",11,4,4,3,12,14,16],["Tottenham",11,4,3,4,12,11,15],["Hull",11,3,5,3,13,11,14],["Aston Villa",11,3,5,3,14,17,14],
   ["Newcastle",11,3,4,4,15,18,13],["Coventry",11,4,0,7,13,21,12],["Fulham",11,2,5,4,11,13,11],["Ipswich",11,3,2,6,15,22,11],
   ["Nottingham",11,2,3,6,9,15,9],["Sunderland",11,2,3,6,8,17,9],["Man United",11,1,5,5,14,23,8],["Crystal Palace",11,2,1,8,12,27,7]]},
- seriea:{zones:{ucl:4,uel:6,rel:18},note:"Falta el Monza–Fiorentina del lunes 23.",rows:[
+ seriea:{zones:{ucl:4,uel:6,rel:18},rows:[
   ["Lazio",12,10,2,0,28,9,32],["Roma",12,9,3,0,36,11,30],["Inter",12,9,2,1,32,17,29],["Milan",12,8,3,1,28,14,27],
   ["Como",12,8,2,2,20,10,26],["Juventus",12,6,3,3,19,12,21],["Frosinone",12,6,2,4,25,20,20],["Nápoles",12,5,3,4,19,14,18],
   ["Bolonia",12,5,3,4,17,15,18],["Génova",12,5,1,6,13,16,16],["Cagliari",12,5,1,6,10,17,16],["Atalanta",12,4,3,5,21,24,15],
-  ["Torino",12,4,2,6,15,18,14],["Lecce",12,3,1,8,12,25,10],["Fiorentina",11,2,3,6,17,25,9],["Parma",12,2,2,8,10,22,8],
-  ["Sassuolo",12,2,2,8,16,31,8],["Monza",11,2,1,8,17,25,7],["Udinese",12,1,3,8,13,26,6],["Venezia",12,2,0,10,8,25,6]]},
+  ["Torino",12,4,2,6,15,18,14],["Monza",12,3,1,8,20,25,10],["Lecce",12,3,1,8,12,25,10],["Fiorentina",12,2,3,7,17,28,9],["Parma",12,2,2,8,10,22,8],
+  ["Sassuolo",12,2,2,8,16,31,8],["Udinese",12,1,3,8,13,26,6],["Venezia",12,2,0,10,8,25,6]]},
  bundes:{zones:{ucl:4,uel:6,rel:17,pl:16},rows:[
   ["Dortmund",10,7,3,0,17,7,24],["Bayern",10,6,4,0,30,10,22],["Friburgo",10,7,1,2,21,10,22],["Leipzig",10,7,0,3,32,14,21],
   ["Leverkusen",10,6,1,3,24,17,19],["Werder",10,5,3,2,21,15,18],["Frankfurt",10,4,3,3,16,20,15],["Stuttgart",10,4,1,5,15,15,13],
@@ -636,13 +636,13 @@ const TABLES = {
   ["Rennes",11,5,2,4,22,22,17],["Lorient",11,4,4,3,10,9,16],["Lens",11,4,2,5,18,16,14],["Toulouse",11,3,5,3,16,15,14],
   ["Le Mans",11,2,5,4,15,21,11],["Troyes",11,3,2,6,10,18,11],["Auxerre",11,3,2,6,14,25,11],["Estrasburgo",11,3,1,7,18,23,10],
   ["Angers",11,2,2,7,9,23,8],["Le Havre",11,0,2,9,10,25,2]]},
- ucl:{ucl:1,zones:{ucl:8,uel:24,rel:25},note:"Clasificación tras la jornada 4 de la fase liga. Del 1º al 8º, directos a octavos; del 9º al 24º, eliminatoria previa; del 25º al 36º, eliminados.",rows:[
-  ["PSG",4,"+15",12],["Real Madrid",4,"+6",12],["Arsenal",4,"+5",10],["Como",4,"+13",9],["Barcelona",4,"+8",9],["Aston Villa",4,"+6",9],
-  ["Man City",4,"+5",9],["Liverpool",4,"+4",9],["Brujas",4,"+4",9],["Sporting",4,"+4",9],["Betis",4,"+2",9],["Dortmund",4,"+2",9],
-  ["Bayern",4,"+7",8],["Stuttgart",4,"+3",7],["Inter",4,"+2",6],["LASK",4,"+1",6],["Man United",4,"0",6],["Galatasaray",4,"−1",6],
-  ["Fenerbahçe",4,"−5",5],["Roma",4,"+2",4],["Shakhtar",4,"0",4],["Viking",4,"−1",4],["Atlético",4,"−1",4],["PSV",4,"−1",4],
-  ["Bodø/Glimt",4,"",4],["Porto",4,"",3],["Nápoles",4,"",3],["Villarreal",4,"",3],["Leipzig",4,"",3],["AEK",4,"",3],
-  ["Sabah",4,"",3],["Feyenoord",4,"",3],["Lens",4,"",3],["Slavia Praga",4,"",1],["Lille",4,"",1],["Slovan",4,"",0]]}
+ ucl:{ucl:1,zones:{ucl:8,uel:24,rel:25},note:"Clasificación provisional de la jornada 5: ya se han jugado los partidos del martes y faltan los del miércoles. Donde no aparece la diferencia de goles, el orden es aproximado. Del 1º al 8º, directos a octavos; del 9º al 24º, eliminatoria previa; del 25º al 36º, eliminados.",rows:[
+  ["Real Madrid",5,"+10",15],["PSG",4,"+15",12],["Como",5,"+14",12],["Betis",5,"+4",12],["Arsenal",5,"+5",11],["Man City",5,"+5",10],
+  ["Dortmund",5,"+2",10],["Barcelona",4,"+8",9],["Aston Villa",5,"+5",9],["Liverpool",4,"+4",9],["Brujas",4,"+4",9],["Sporting",4,"+4",9],
+  ["Galatasaray",5,"0",9],["Bayern",4,"+7",8],["Stuttgart",4,"+3",7],["Bodø/Glimt",5,"",7],["Inter",4,"+2",6],["LASK",5,"0",6],
+  ["Man United",4,"0",6],["Porto",5,"",6],["Leipzig",5,"",6],["Fenerbahçe",4,"−5",5],["Roma",4,"+2",4],["Shakhtar",4,"0",4],
+  ["Viking",4,"−1",4],["Atlético",4,"−1",4],["Nápoles",5,"",4],["PSV",5,"−5",4],["Villarreal",4,"",3],["AEK",5,"",3],
+  ["Sabah",4,"",3],["Feyenoord",5,"",3],["Lens",5,"",3],["Slavia Praga",4,"",1],["Lille",4,"",1],["Slovan",5,"",0]]}
 };
 
 const SCORERS = {
@@ -650,7 +650,7 @@ const SCORERS = {
   facts:[["9","asistencias de Lamine Yamal, líder de la liga"],["19","goles más asistencias de Lamine Yamal, el que más participa en goles"],["37","goles y asistencias entre Raphinha y Lamine"]]},
  premier:{label:"Premier League, hasta el 21 de noviembre",list:[["Erling Haaland","Man City",9],["Alexander Isak","Liverpool",7],["Nicolas Jackson","Aston Villa",6],["Thierno Barry","Everton",6],["Rayan Cherki","Man City",5],["Morgan Rogers","Chelsea",5],["João Pedro","Chelsea",5],["Evanilson","Bournemouth",5],["Marcus Tavernier","Bournemouth",5],["Bruno Fernandes","Man United",4],["Bryan Mbeumo","Man United",4]],
   facts:[["5","asistencias de Declan Rice (Arsenal), líder de la Premier"],["3","goles encajados por el Arsenal en 4 partidos de Champions"]]},
- seriea:{label:"Serie A, tras la jornada 12",list:[["Donyell Malen","Roma",12],["Gustavo Varela","Monza",9],["Antonio Raimondo","Frosinone",8],["Nikola Krstović","Atalanta",7],["Pio Esposito","Inter",6],["Marcus Thuram","Inter",6],["Alphadjo Cissè","Milan",6],["Tijjani Noslin","Lazio",6],["Milutin Osmajić","Génova",6],["Adrien Rabiot","Milan",5],["Tasos Douvikas","Como",5]],
+ seriea:{label:"Serie A, tras la jornada 12",list:[["Donyell Malen","Roma",12],["Gustavo Varela","Monza",11],["Antonio Raimondo","Frosinone",8],["Nikola Krstović","Atalanta",7],["Pio Esposito","Inter",6],["Marcus Thuram","Inter",6],["Alphadjo Cissè","Milan",6],["Tijjani Noslin","Lazio",6],["Milutin Osmajić","Génova",6],["Adrien Rabiot","Milan",5],["Tasos Douvikas","Como",5]],
   facts:[["3","goles de Pio Esposito en el 4-4 del Inter en Bérgamo"],["5","asistencias de Wesley, Miranda y Zaccagni, líderes de la Serie A"]]},
  bundes:{label:"Bundesliga, tras la jornada 10",list:[["Niclas Füllkrug","Werder",9],["Patrik Schick","Leverkusen",9],["Jonathan Burkardt","Frankfurt",6],["Younes Ebnoutalib","Frankfurt",6],["Michael Olise","Bayern",6],["Ermedin Demirović","Stuttgart",5],["Felix Nmecha","Dortmund",5],["Yuito Suzuki","Friburgo",5],["Harry Kane","Bayern",4]],
   facts:[["7","asistencias de Harry Kane, que suma 11 participaciones en gol"],["4-0","del Leverkusen al Paderborn, con doblete de Moreira"]]},
