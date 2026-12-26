@@ -188,6 +188,31 @@ NOTICIAS = {
 DIARIOS = {"marca.com": "Marca", "as.com": "AS", "sport.es": "Sport", "mundodeportivo.com": "Mundo Deportivo"}
 FILTRO_DIARIOS = " (" + " OR ".join("site:" + d for d in DIARIOS) + ")"
 
+# Palabras que tiene que llevar el titular para contar como noticia del equipo
+CLAVES = {
+    "Barcelona": ["barca", "barcelona", "culer", "azulgrana", "blaugrana", "flick"],
+    "Osasuna": ["osasuna", "rojillo", "el sadar"],
+    "Atlético": ["atletico", "atleti", "simeone", "colchoner", "rojiblanc"],
+    "Real Madrid": ["real madrid", "madridista", "mourinho", "bernabeu", "merengue", "blanco"],
+    "Liverpool": ["liverpool", "reds", "anfield", "iraola"],
+    "Chelsea": ["chelsea", "stamford"],
+    "Man City": ["manchester city", "man city", "city de", "citizen", "maresca"],
+    "Arsenal": ["arsenal", "gunners", "arteta"],
+    "Man United": ["manchester united", "man united", "united", "pochettino", "old trafford"],
+    "Inter": ["inter "],
+    "Juventus": ["juventus", "juve"],
+    "Milan": ["milan"],
+    "Como": ["como 1907", "fabregas", "del como", "el como", "al como"],
+    "Bayern": ["bayern"],
+    "Dortmund": ["dortmund", "borussia"],
+    "Leverkusen": ["leverkusen"],
+    "Leipzig": ["leipzig"],
+    "PSG": ["psg", "paris saint", "luis enrique"],
+    "Lille": ["lille"],
+    "Mónaco": ["monaco"],
+    "Marsella": ["marsella", "marseille", "olympique"],
+}
+
 informe = []
 
 
@@ -371,6 +396,9 @@ def actualizar_noticias():
             web = urllib.parse.urlparse((fuente_el.get("url") if fuente_el is not None else "") or "").netloc.lower()
             diario = next((n for d, n in DIARIOS.items() if web == d or web.endswith("." + d)), None)
             if not diario:
+                continue
+            claro = " " + normal(titulo) + " "
+            if not any(c in claro for c in CLAVES.get(equipo, [normal(equipo)])):
                 continue
             try:
                 cuando = parsedate_to_datetime(it.findtext("pubDate") or "")
