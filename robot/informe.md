@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 26/12/2026 22:39 (hora de Madrid)
+Última vuelta: 26/12/2026 22:44 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -25,7 +25,7 @@
 - ✅ **Noticias de Inter**: 6 titulares.
 - ✅ **Noticias de Juventus**: 6 titulares.
 - ✅ **Noticias de Milan**: 6 titulares.
-- ✅ **Noticias de Como**: 6 titulares.
+- ✅ **Noticias de Como**: 3 titulares.
 - ✅ **Noticias de Bayern**: 6 titulares.
 - ✅ **Noticias de Dortmund**: 6 titulares.
 - ✅ **Noticias de Leverkusen**: 6 titulares.
