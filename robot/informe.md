@@ -1,10 +1,15 @@
 # Informe del robot
 
-Última vuelta: 26/12/2026 22:29 (hora de Madrid)
+Última vuelta: 26/12/2026 22:39 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
-- ⚠️ **Resultados**: falta el secreto FOOTBALL_DATA_TOKEN en GitHub, así que no se han actualizado. Las noticias sí funcionan.
+- ✅ **LaLiga**: 380 partidos de la temporada leídos, 20 equipos en la tabla.
+- ✅ **Premier League**: 380 partidos de la temporada leídos, 20 equipos en la tabla.
+- ✅ **Serie A**: 380 partidos de la temporada leídos, 20 equipos en la tabla.
+- ✅ **Bundesliga**: 306 partidos de la temporada leídos, 18 equipos en la tabla.
+- ✅ **Ligue 1**: 306 partidos de la temporada leídos, 18 equipos en la tabla.
+- ✅ **Champions**: 144 partidos de la temporada leídos, 36 equipos en la tabla.
 
 ## Noticias
 
