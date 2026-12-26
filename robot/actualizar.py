@@ -185,6 +185,9 @@ NOTICIAS = {
     "Marsella": '"Olympique de Marsella" OR "Marsella" fútbol',
 }
 
+DIARIOS = {"marca.com": "Marca", "as.com": "AS", "sport.es": "Sport", "mundodeportivo.com": "Mundo Deportivo"}
+FILTRO_DIARIOS = " (" + " OR ".join("site:" + d for d in DIARIOS) + ")"
+
 informe = []
 
 
@@ -353,7 +356,7 @@ def actualizar_noticias():
     limite = AHORA - timedelta(days=4)
     for equipo, busqueda in NOTICIAS.items():
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-            {"q": busqueda + " when:3d", "hl": "es", "gl": "ES", "ceid": "ES:es"})
+            {"q": "(" + busqueda + ")" + FILTRO_DIARIOS + " when:3d", "hl": "es", "gl": "ES", "ceid": "ES:es"})
         try:
             raiz = ET.fromstring(descargar(url))
         except Exception as e:  # noqa: BLE001
@@ -363,7 +366,12 @@ def actualizar_noticias():
         for it in raiz.iter("item"):
             titulo = (it.findtext("title") or "").strip()
             enlace = (it.findtext("link") or "").strip()
+            fuente_el = it.find("source")
             fuente = (it.findtext("source") or "").strip()
+            web = urllib.parse.urlparse((fuente_el.get("url") if fuente_el is not None else "") or "").netloc.lower()
+            diario = next((n for d, n in DIARIOS.items() if web == d or web.endswith("." + d)), None)
+            if not diario:
+                continue
             try:
                 cuando = parsedate_to_datetime(it.findtext("pubDate") or "")
             except Exception:  # noqa: BLE001
@@ -377,7 +385,7 @@ def actualizar_noticias():
                 if equipo not in vistos[clave]["eq"]:
                     vistos[clave]["eq"].append(equipo)
                 continue
-            item = {"t": titulo, "f": fuente or "Prensa", "u": enlace, "d": cuando.astimezone(timezone.utc).isoformat(), "eq": [equipo]}
+            item = {"t": titulo, "f": diario, "u": enlace, "d": cuando.astimezone(timezone.utc).isoformat(), "eq": [equipo]}
             vistos[clave] = item
             items.append(item)
             n += 1
