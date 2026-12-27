@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 27/12/2026 16:24 (hora de Madrid)
+Última vuelta: 27/12/2026 21:42 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -14,7 +14,7 @@
 ## Noticias
 
 - ✅ **Noticias de Barcelona**: 6 titulares.
-- ✅ **Noticias de Osasuna**: 1 titulares.
+- ✅ **Noticias de Osasuna**: 3 titulares.
 - ✅ **Noticias de Atlético**: 6 titulares.
 - ✅ **Noticias de Real Madrid**: 6 titulares.
 - ✅ **Noticias de Liverpool**: 6 titulares.
@@ -22,15 +22,15 @@
 - ✅ **Noticias de Man City**: 6 titulares.
 - ✅ **Noticias de Arsenal**: 6 titulares.
 - ✅ **Noticias de Man United**: 6 titulares.
-- ✅ **Noticias de Inter**: 3 titulares.
-- ✅ **Noticias de Juventus**: 5 titulares.
+- ✅ **Noticias de Inter**: 4 titulares.
+- ✅ **Noticias de Juventus**: 6 titulares.
 - ✅ **Noticias de Milan**: 6 titulares.
 - ✅ **Noticias de Como**: 1 titulares.
-- ✅ **Noticias de Bayern**: 6 titulares.
-- ✅ **Noticias de Dortmund**: 3 titulares.
-- ✅ **Noticias de Leverkusen**: 0 titulares.
+- ✅ **Noticias de Bayern**: 5 titulares.
+- ✅ **Noticias de Dortmund**: 5 titulares.
+- ✅ **Noticias de Leverkusen**: 1 titulares.
 - ✅ **Noticias de Leipzig**: 0 titulares.
-- ✅ **Noticias de PSG**: 3 titulares.
-- ✅ **Noticias de Lille**: 1 titulares.
+- ✅ **Noticias de PSG**: 6 titulares.
+- ✅ **Noticias de Lille**: 0 titulares.
 - ✅ **Noticias de Mónaco**: 0 titulares.
 - ✅ **Noticias de Marsella**: 1 titulares.
