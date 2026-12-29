@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 29/12/2026 12:10 (hora de Madrid)
+Última vuelta: 29/12/2026 19:54 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -9,12 +9,12 @@
 - ✅ **Serie A**: 380 partidos de la temporada leídos, 20 equipos en la tabla.
 - ✅ **Bundesliga**: 306 partidos de la temporada leídos, 18 equipos en la tabla.
 - ✅ **Ligue 1**: 306 partidos de la temporada leídos, 18 equipos en la tabla.
-- ✅ **Champions**: 144 partidos de la temporada leídos, 36 equipos en la tabla.
+- ✅ **Champions**: 144 partidos de la temporada leídos, 0 equipos en la tabla.
 
 ## Noticias
 
 - ✅ **Noticias de Barcelona**: 6 titulares.
-- ✅ **Noticias de Osasuna**: 3 titulares.
+- ✅ **Noticias de Osasuna**: 4 titulares.
 - ✅ **Noticias de Atlético**: 6 titulares.
 - ✅ **Noticias de Real Madrid**: 6 titulares.
 - ✅ **Noticias de Liverpool**: 6 titulares.
@@ -31,6 +31,6 @@
 - ✅ **Noticias de Leverkusen**: 2 titulares.
 - ✅ **Noticias de Leipzig**: 0 titulares.
 - ✅ **Noticias de PSG**: 6 titulares.
-- ✅ **Noticias de Lille**: 2 titulares.
+- ✅ **Noticias de Lille**: 3 titulares.
 - ✅ **Noticias de Mónaco**: 1 titulares.
-- ✅ **Noticias de Marsella**: 1 titulares.
+- ✅ **Noticias de Marsella**: 0 titulares.
