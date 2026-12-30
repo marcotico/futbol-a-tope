@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 30/12/2026 17:13 (hora de Madrid)
+Última vuelta: 30/12/2026 23:12 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -22,7 +22,7 @@
 - ✅ **Noticias de Man City**: 6 titulares.
 - ✅ **Noticias de Arsenal**: 6 titulares.
 - ✅ **Noticias de Man United**: 6 titulares.
-- ✅ **Noticias de Inter**: 3 titulares.
+- ✅ **Noticias de Inter**: 2 titulares.
 - ✅ **Noticias de Juventus**: 6 titulares.
 - ✅ **Noticias de Milan**: 6 titulares.
 - ✅ **Noticias de Como**: 1 titulares.
