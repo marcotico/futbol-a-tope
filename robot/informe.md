@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 31/12/2026 12:07 (hora de Madrid)
+Última vuelta: 31/12/2026 19:51 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -26,11 +26,11 @@
 - ✅ **Noticias de Juventus**: 6 titulares.
 - ✅ **Noticias de Milan**: 6 titulares.
 - ✅ **Noticias de Como**: 1 titulares.
-- ✅ **Noticias de Bayern**: 6 titulares.
-- ✅ **Noticias de Dortmund**: 3 titulares.
-- ✅ **Noticias de Leverkusen**: 2 titulares.
+- ✅ **Noticias de Bayern**: 4 titulares.
+- ✅ **Noticias de Dortmund**: 0 titulares.
+- ✅ **Noticias de Leverkusen**: 1 titulares.
 - ✅ **Noticias de Leipzig**: 1 titulares.
 - ✅ **Noticias de PSG**: 6 titulares.
 - ✅ **Noticias de Lille**: 3 titulares.
 - ✅ **Noticias de Mónaco**: 6 titulares.
-- ✅ **Noticias de Marsella**: 0 titulares.
+- ✅ **Noticias de Marsella**: 1 titulares.
