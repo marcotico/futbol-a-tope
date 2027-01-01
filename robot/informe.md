@@ -1,6 +1,6 @@
 # Informe del robot
 
-Última vuelta: 01/01/2027 18:30 (hora de Madrid)
+Última vuelta: 02/01/2027 00:46 (hora de Madrid)
 
 ## Resultados y clasificaciones
 
@@ -23,10 +23,10 @@
 - ✅ **Noticias de Arsenal**: 6 titulares.
 - ✅ **Noticias de Man United**: 6 titulares.
 - ✅ **Noticias de Inter**: 3 titulares.
-- ✅ **Noticias de Juventus**: 6 titulares.
+- ✅ **Noticias de Juventus**: 5 titulares.
 - ✅ **Noticias de Milan**: 6 titulares.
-- ✅ **Noticias de Como**: 3 titulares.
-- ✅ **Noticias de Bayern**: 4 titulares.
+- ✅ **Noticias de Como**: 4 titulares.
+- ✅ **Noticias de Bayern**: 5 titulares.
 - ✅ **Noticias de Dortmund**: 0 titulares.
 - ✅ **Noticias de Leverkusen**: 1 titulares.
 - ✅ **Noticias de Leipzig**: 1 titulares.
